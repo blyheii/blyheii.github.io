@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武网官网登录入口 | 武汉网球公开赛官方品牌站 - 赛事资讯与观赛指南</title>
+<meta name="description" content="武网官网登录入口是武汉网球公开赛官方品牌门户，提供赛事日程、球员阵容、场馆交通、会员登录指引与观赛服务，一站直达武网官网登录入口。">
+<meta name="keywords" content="武网官网登录入口,武汉网球公开赛,武网赛事,光谷国际网球中心,观赛指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.wuhanopen.example/">
+<style>
+:root{
+  --brand:#0e6f6b;
+  --brand-deep:#074f4c;
+  --brand-light:#e3f4f2;
+  --accent:#e8a020;
+  --accent-deep:#c07d0a;
+  --ink:#12282b;
+  --ink-soft:#3f5c60;
+  --line:#d6e5e4;
+  --bg:#f6fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(9,60,58,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:600;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-family:inherit;
+}
+.btn:hover,.btn:focus{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-light);color:var(--brand-deep)}
+.btn.accent{background:var(--accent);color:#2a1c00}
+.btn.accent:hover{background:var(--accent-deep);color:#fff}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.08em}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-soft);font-weight:500;transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--brand-deep);font-size:1.3rem;
+  align-items:center;justify-content:center;font-family:inherit;
+}
+@media(max-width:940px){
+  .menu-toggle{display:inline-flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:520px;overflow:auto}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem}
+  nav.main a{padding:.75rem .8rem;border-radius:10px}
+  .nav-actions .btn.accent{display:none}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#074f4c 0%,#0e6f6b 48%,#12938c 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,160,32,.45),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .kicker{
+  display:inline-block;background:rgba(232,160,32,.22);border:1px solid rgba(232,160,32,.6);
+  color:#ffe3ae;padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.1em;margin-bottom:1rem;font-weight:600;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dbf2f0;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.65)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.92rem;color:#e4f6f4}
+.hero-card li{display:flex;gap:.55rem;align-items:flex-start}
+.hero-card li b{color:#ffd98a;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:clamp(1.6rem,4vw,2.4rem);position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#ffd98a;line-height:1.2}
+.stat span{font-size:.8rem;color:#dbf2f0}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* generic cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.5rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(9,60,58,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9dcd9}
+.card p:last-child{margin-bottom:0}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-deep);background:var(--brand-light);padding:.18rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* schedule */
+.schedule{border-collapse:collapse;width:100%;font-size:.94rem;background:#fff;border-radius:var(--radius);overflow:hidden}
+.schedule caption{text-align:left;font-size:1.2rem;font-weight:700;color:var(--brand-deep);margin-bottom:.8rem}
+.schedule th,.schedule td{padding:.75rem .9rem;border-bottom:1px solid var(--line);text-align:left}
+.schedule th{background:var(--brand-light);color:var(--brand-deep);font-size:.86rem;letter-spacing:.04em}
+.schedule tr:hover td{background:#f2fbfa}
+.schedule td .pill{display:inline-block;font-size:.75rem;padding:.1rem .5rem;border-radius:999px;background:var(--brand-light);color:var(--brand-deep);font-weight:600}
+.schedule td .pill.final{background:#fdeecb;color:var(--accent-deep)}
+.table-scroll{overflow-x:auto;border-radius:var(--radius)}
+
+/* player cards */
+.player-card{text-align:left}
+.player-photo{
+  width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:.9rem;
+  background:#dbeceb;
+}
+.player-card .meta{font-size:.84rem;color:var(--ink-soft);margin-bottom:.5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.news-item[hidden]{display:none}
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--brand)}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin:-.4rem 0 .9rem}
+.empty-tip{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center}
+.empty-tip.show{display:block}
+
+/* login guide */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{
+  position:relative;padding:.9rem 0 .9rem 3.2rem;border-bottom:1px dashed var(--line);
+}
+.steps li:last-child{border-bottom:0}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:0;top:.9rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.92rem;
+}
+.steps li strong{color:var(--brand-deep)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .ico{flex:0 0 auto;transition:transform .2s ease;color:var(--brand);font-weight:700}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{padding-bottom:.9rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* interaction bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.action-bar .btn{padding:.55rem 1.05rem;font-size:.88rem}
+.count{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* CTA panel */
+.cta-panel{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-panel h2{color:#fff}
+.cta-panel p{color:#d9f1ef;margin-bottom:0}
+@media(max-width:760px){.cta-panel{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:#0a2b2c;color:#bfdedb;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.92rem}
+footer.site a{color:#e0f3f1}
+footer.site a:hover{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9cc3c0;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0a2b2c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:120;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(6,30,30,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal.open{display:flex}
+.modal-inner{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(520px,100%);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal-inner h2{font-size:1.2rem}
+.modal-inner label{display:block;font-size:.88rem;font-weight:600;margin:.7rem 0 .25rem;color:var(--ink-soft)}
+.modal-inner input,.modal-inner textarea{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.94rem;
+}
+.modal-inner textarea{min-height:96px;resize:vertical}
+.modal-close{
+  background:transparent;border:0;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--ink-soft);
+  float:right;padding:.1rem .3rem;font-family:inherit;
+}
+.modal-close:hover{color:var(--brand-deep)}
+
+/* back to top */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+  z-index:110;box-shadow:var(--shadow);font-family:inherit;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+.article-meta{font-size:.83rem;color:var(--ink-soft);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.6rem}
+.prose p{color:var(--ink-soft)}
+.prose strong{color:var(--ink)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.figure-frame{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.figure-frame figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="武网官网登录入口 首页">
+      <span class="mark" aria-hidden="true">武</span>
+      <span>武网官网登录入口<small>WUHAN OPEN · 官方品牌门户</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">赛事概览</a></li>
+        <li><a href="#schedule">赛程日程</a></li>
+        <li><a href="#players">球员阵容</a></li>
+        <li><a href="#login">登录指引</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn accent" type="button" data-open="loginModal">登录入口</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">光谷国际网球中心 · 年度网球盛会</span>
+        <h1 id="hero-title">武网官网登录入口</h1>
+        <p class="lead">武网官网登录入口是武汉网球公开赛面向球迷与会员的统一门户。通过武网官网登录入口，你可以完成会员账号登录、查询赛程与票务信息、预约观赛服务，并了解球员动态与场馆交通指引，让每一次到场都从容有序。</p>
+        <div class="hero-cta">
+          <button class="btn accent" type="button" data-open="loginModal">进入武网官网登录入口</button>
+          <a class="btn ghost" href="#schedule">查看年度赛程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="登录服务要点">
+        <h2>登录后可使用的服务</h2>
+        <ul>
+          <li><b>01</b> 会员中心查看票务订单与入场凭证</li>
+          <li><b>02</b> 订阅开赛提醒与场地变更通知</li>
+          <li><b>03</b> 预约观赛接驳、寄存与无障碍服务</li>
+          <li><b>04</b> 参与球迷互动活动与球员见面预约</li>
+        </ul>
+      </aside>
+    </div>
+    <div class="container stats">
+      <div class="stat"><strong>9月</strong><span>正赛集中周期</span></div>
+      <div class="stat"><strong>3</strong><span>比赛主场地</span></div>
+      <div class="stat"><strong>7</strong><span>比赛日观赛时段</span></div>
+      <div class="stat"><strong>24h</strong><span>在线登录服务</span></div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="split">
+        <div class="prose">
+          <div class="section-head">
+            <span class="eyebrow">赛事概览</span>
+            <h2 id="intro-title">武网官网登录入口背后的赛事脉络</h2>
+          </div>
+          <p>武汉网球公开赛是华中地区长期举办的国际网球赛事品牌，主场馆设于东湖高新区的光谷国际网球中心。<strong>武网官网登录入口</strong>汇聚赛事官方信息，是球迷在赛前、赛中、赛后获取权威内容的第一站。无论你是首次购票入场的观众，还是每年固定到场的资深球迷，都能在武网官网登录入口找到对应的入口与说明。</p>
+          <p>赛事通常跨越初秋时段，白天场与夜场交替进行，中心球场、副场与训练场同步开放观赛动线。登录后可在个人中心查看已绑定场次的入场时间、安检提示和观众通道编号，减少现场排队与误场的情况。</p>
+          <p>为了让不同人群都能顺利观赛，武网官网登录入口还整理了交通、餐饮、纪念品与志愿者服务信息。地铁接驳、临时停车场与步行路线在赛事期间会动态调整，登录会员账号后可收到推送提醒，避免因信息滞后影响行程安排。</p>
+          <div class="action-bar">
+            <button class="btn ghost" type="button" id="likeBtn" aria-pressed="false">👍 喜欢这份指南 <span class="count" id="likeCount">236</span></button>
+            <button class="btn ghost" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+            <button class="btn ghost" type="button" id="copyBtn">复制页面链接</button>
+          </div>
+        </div>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=900&q=70" alt="光谷国际网球中心中心球场外景与观众入场通道" width="900" height="600" loading="lazy">
+          <figcaption>中心球场外的观众通道，赛事期间分时段开放入场。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛程日程</span>
+        <h2 id="schedule-title">年度赛程安排与登录提醒</h2>
+        <p>以下日程为赛事常规编排方式示例，具体开赛时间以武网官网登录入口会员中心发布的通知为准。登录后可一键订阅关注场次，系统会在开赛前一天发送提醒。</p>
+      </div>
+      <div class="table-scroll">
+        <table class="schedule">
+          <caption>武汉网球公开赛典型赛程结构</caption>
+          <thead>
+            <tr><th scope="col">阶段</th><th scope="col">时间</th><th scope="col">场地</th><th scope="col">登录服务</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>资格赛</td><td>9月第1周</td><td>副场 1 号场</td><td><span class="pill">开放观赛预约</span></td></tr>
+            <tr><td>单打首轮</td><td>9月第2周 周一至周三</td><td>中心球场 · 副场</td><td><span class="pill">票务凭证下载</span></td></tr>
+            <tr><td>双打与混双</td><td>9月第2周 周四</td><td>2 号球场</td><td><span class="pill">训练场观摩登记</span></td></tr>
+            <tr><td>四分之一决赛</td><td>9月第2周 周五</td><td>中心球场</td><td><span class="pill">接驳车预约</span></td></tr>
+            <tr><td>半决赛</td><td>9月第2周 周六</td><td>中心球场</td><td><span class="pill">入场时段选择</span></td></tr>
+            <tr><td>决赛日</td><td>9月第3周 周日</td><td>中心球场</td><td><span class="pill final">决赛专属服务</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="players" aria-labelledby="players-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">球员阵容</span>
+        <h2 id="players-title">值得关注的参赛球员与观赛看点</h2>
+        <p>武网官网登录入口每届都会上线球员追踪页面。登录后可将喜欢的球员加入关注列表，训练场观摩时间与媒体见面安排会同步更新。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card player-card">
+          <img class="player-photo" src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=800&q=70" alt="女单选手在中心球场底线回球的比赛瞬间" width="800" height="500" loading="lazy">
+          <span class="tag">女单 · 底线型</span>
+          <h3>底线相持的耐心之战</h3>
+          <p class="meta">看点：多拍回合 · 反手斜线变化</p>
+          <p>中心球场的球速偏快，底线型选手在开局阶段往往会用较长回合试探对手移动。登录武网官网登录入口查看历史对战数据，可以看到这类选手在第三盘的得分率变化。</p>
+        </article>
+        <article class="card player-card">
+          <img class="player-photo" src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=800&q=70" alt="网球选手在网前截击的瞬间与观众席背景" width="800" height="500" loading="lazy">
+          <span class="tag">双打 · 网前型</span>
+          <h3>网前配合的默契程度</h3>
+          <p class="meta">看点：截击线路 · 二发抢攻</p>
+          <p>双打赛场节奏更紧凑，网前选位决定了多数关键分的归属。通过武网官网登录入口的赛程订阅，可以把双打场次单独加入日历，避免与单打同日时段冲突。</p>
+        </article>
+        <article class="card player-card">
+          <img class="player-photo" src="https://images.unsplash.com/photo-1530915365347-e35b749a0381?auto=format&fit=crop&w=800&q=70" alt="球员在训练场进行发球练习的场景" width="800" height="500" loading="lazy">
+          <span class="tag">新秀 · 发球型</span>
+          <h3>新秀球员的发球武器</h3>
+          <p class="meta">看点：一发落点 · 抢七心理</p>
+          <p>每年都有新面孔通过资格赛进入正赛。训练场观摩是了解新秀状态的好方式，登录后在会员中心完成观摩登记，可获取当日训练场次表。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="login" aria-labelledby="login-title" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">登录指引</span>
+        <h2 id="login-title">如何顺利使用武网官网登录入口</h2>
+        <p>为了保障账号与票务信息安全，武网官网登录入口采用实名绑定与短信校验相结合的方式。第一次使用的球迷按以下步骤操作即可完成。</p>
+      </div>
+      <div class="split">
+        <ol class="steps">
+          <li><strong>准备信息：</strong>提前准备本人手机号与购票时使用的证件信息，二者需与订单保持一致，否则可能出现登录后无法查看票务的情况。</li>
+          <li><strong>进入入口：</strong>在浏览器地址栏输入官方域名进入武网官网登录入口首页，点击右上角"登录"按钮，跳转至统一身份验证页面。</li>
+          <li><strong>完成校验：</strong>输入手机号并获取验证码，验证码有效期为 5 分钟；连续输错 3 次将进入冷却期，需要等待后重新获取。</li>
+          <li><strong>绑定与确认：</strong>首次登录需补充昵称并确认观赛偏好，完成后可在会员中心看到"票务订单""关注球员""服务预约"三个板块。</li>
+          <li><strong>设备管理：</strong>如更换手机或平板，建议在安全设置中移除旧设备授权，避免出现重复登录提示。</li>
+        </ol>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="球迷使用手机在网球赛事现场查看电子入场凭证" width="900" height="600" loading="lazy">
+          <figcaption>电子凭证与会员中心在移动端均可查看，入场前请提前打开。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">赛事资讯</span>
+        <h2 id="news-title">武网官网登录入口资讯速览</h2>
+        <p>按主题筛选或搜索关键词，快速定位你关心的内容。所有资讯围绕赛事服务与观赛体验展开，登录后可订阅更新提醒。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="赛事" aria-pressed="false">赛事</button>
+        <button class="chip" type="button" data-filter="服务" aria-pressed="false">服务</button>
+        <button class="chip" type="button" data-filter="交通" aria-pressed="false">交通</button>
+        <button class="chip" type="button" data-filter="文化" aria-pressed="false">文化</button>
+      </div>
+      <div class="search-box">
+        <label class="sr-only" for="newsSearch">搜索资讯</label>
+        <input id="newsSearch" type="search" placeholder="输入关键词，如 接驳、票务、训练场" autocomplete="off">
+        <button class="btn ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint">共 6 条资讯，可按分类或关键词筛选。</p>
+
+      <div class="grid g3" id="newsGrid">
+        <article class="card news-item" data-cat="赛事">
+          <span class="tag">赛事</span>
+          <h3>开赛前入场时段的调整说明</h3>
+          <p>为缓解中心球场入口人流集中，赛事期间下午场入场时段调整为分三批放行。登录武网官网登录入口会员中心可查看自己订单对应的批次与通道编号。</p>
+        </article>
+        <article class="card news-item" data-cat="服务">
+          <span class="tag">服务</span>
+          <h3>会员中心新增服务预约模块</h3>
+          <p>寄存、轮椅借用与儿童看护等现场服务已支持在线预约。完成登录后选择场次并提交需求，系统会在开赛前一天给出确认结果。</p>
+        </article>
+        <article class="card news-item" data-cat="交通">
+          <span class="tag">交通</span>
+          <h3>赛事期间地铁接驳线路安排</h3>
+          <p>比赛日增设从地铁站至光谷国际网球中心的短途接驳，末班车随夜场结束时间顺延。登录后可预约接驳座位，减少场外等待。</p>
+        </article>
+        <article class="card news-item" data-cat="文化">
+          <span class="tag">文化</span>
+          <h3>球迷互动区的城市文化展陈</h3>
+          <p>今年互动区增加本地非遗手作与网球主题展陈，观众可凭登录后的电子凭证领取纪念章。展陈区域位于中心球场东侧连廊。</p>
+        </article>
+        <article class="card news-item" data-cat="赛事">
+          <span class="tag">赛事</span>
+          <h3>训练场观摩的开放规则</h3>
+          <p>训练场采用分时段开放，观众需在会员中心完成观摩登记。每日名额有限，登录后可在"关注球员"页面查看训练安排变动。</p>
+        </article>
+        <article class="card news-item" data-cat="服务">
+          <span class="tag">服务</span>
+          <h3>电子凭证与纸质票的使用区别</h3>
+          <p>电子凭证需在入场前打开至亮屏状态，纸质票请勿折叠芯片区域。两类凭证均需与实名信息一致，登录后在订单详情可核对。</p>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的资讯，试试更换关键词或选择"全部"分类。</div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于武网官网登录入口的高频疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页面底部入口反馈，我们会整理后统一说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收不到登录验证码怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认手机号是否为购票时预留的号码，并检查短信拦截设置。若多次未收到，可等待 5 分钟后重新获取；仍无法完成登录时，请在赛事现场服务台出示订单信息协助处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">登录后看不到我的票务订单？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数情况是订单使用的证件信息与当前登录账号不一致。可在会员中心尝试"关联订单"，输入订单编号与购票证件后四位完成绑定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一账号可以在多台设备登录吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>允许在手机与平板等个人设备上登录，但同一时间建议保持单端活跃。若在公共设备上登录，离开前请主动退出并清除浏览记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">赛程临时调整会在哪里通知？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>赛程与场地调整会同步至武网官网登录入口的会员中心与订阅提醒。建议在赛前一天与开赛前两小时各查看一次，以免错过变更。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">现场可以协助完成登录吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>中心球场与副场入口均设有观众服务台，工作人员可协助完成验证码校验与订单关联，但不会代用户操作支付或修改实名信息。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem">
+        <button class="btn ghost" type="button" data-open="feedbackModal">提交问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2 id="cta-title">从武网官网登录入口开始你的观赛计划</h2>
+          <p>完成登录后，你可以订阅赛程、预约现场服务并关注喜爱的球员。提前规划入场时段与交通方式，让每一个比赛日都更从容。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn accent" type="button" data-open="loginModal">立即登录</button>
+          <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.6)" href="#news">浏览最新资讯</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>武网官网登录入口</h3>
+        <p style="margin-bottom:.6rem">武汉网球公开赛官方品牌门户，提供赛程、球员、票务与会员登录相关服务说明。本站内容围绕武网官网登录入口的使用场景整理。</p>
+        <p style="font-size:.82rem;color:#9cc3c0">赛事信息以官方发布为准，页面内容更新时间：2026年12月3日。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">赛事概览</a></li>
+          <li><a href="#schedule">赛程日程</a></li>
+          <li><a href="#players">球员阵容</a></li>
+          <li><a href="#login">登录指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观赛服务</h3>
+        <ul>
+          <li><a href="#news">交通接驳资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#login">电子凭证说明</a></li>
+          <li><button class="btn ghost" style="padding:.1rem .5rem;font-size:.85rem" type="button" data-open="feedbackModal">问题反馈</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>场馆位置</h3>
+        <p>光谷国际网球中心<br>武汉市东湖高新区<br>赛事期间请优先选择公共交通</p>
+        <p><a href="#top">返回页面顶部 ↑</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 武网官网登录入口 · 品牌门户示例页面</span>
+      <span>本页面为品牌信息展示用途，不构成票务承诺。</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 登录弹窗 -->
+<div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" type="button" data-close aria-label="关闭登录窗口">×</button>
+    <h2 id="loginModalTitle">进入武网官网登录入口</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">输入手机号获取验证码完成登录。本演示不会真实发送短信。</p>
+    <form id="loginForm">
+      <label for="loginPhone">手机号</label>
+      <input id="loginPhone" name="phone" type="tel" inputmode="numeric" placeholder="请输入 11 位手机号" maxlength="11" required>
+      <label for="loginCode">验证码</label>
+      <input id="loginCode" name="code" type="text" inputmode="numeric" placeholder="6 位数字验证码" maxlength="6">
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn" type="submit">登录</button>
+        <button class="btn ghost" type="button" id="sendCode">获取验证码</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+  <div class="modal-inner">
+    <button class="modal-close" type="button" data-close aria-label="关闭反馈窗口">×</button>
+    <h2 id="feedbackTitle">问题反馈</h2>
+    <p style="font-size:.9rem;color:var(--ink-soft)">描述你在武网官网登录入口遇到的问题，我们会整理后统一说明。</p>
+    <form id="feedbackForm">
+      <label for="fbType">问题类型</label>
+      <input id="fbType" name="type" type="text" placeholder="如：登录验证码、订单关联" required>
+      <label for="fbMsg">详细说明</label>
+      <textarea id="fbMsg" name="msg" placeholder="请简要描述情况" required></textarea>
+      <div style="margin-top:1rem">
+        <button class="btn" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"武网官网登录入口",
+  "alternateName":"武汉网球公开赛官方品牌门户",
+  "url":"https://www.wuhanopen.example/",
+  "description":"武网官网登录入口提供武汉网球公开赛赛事日程、球员阵容、会员登录指引与观赛服务信息。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"武汉网球公开赛",
+    "url":"https://www.wuhanopen.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wuhanopen.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '×' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 滚动高亮导航 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 236;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      baseLikes -= 1;
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.innerHTML = '👍 喜欢这份指南 <span class="count">' + baseLikes + '</span>';
+      showToast('已取消点赞');
+    } else {
+      baseLikes += 1;
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.innerHTML = '👍 已点赞 <span class="count">' + baseLikes + '</span>';
+      showToast('感谢你的支持！');
+    }
+    likeCount = likeBtn.querySelector('.count');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 资讯筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('newsSearch');
+  var clearSearch = document.getElementById('clearSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchHint = document.getElementById('searchHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = currentCat === 'all' || item.getAttribute('data-cat') === currentCat;
+      var textOk = q === '' || item.textContent.toLowerCase().indexOf(q) !== -1;
+      if(catOk && textOk){
+        item.hidden = false;
+        visible += 1;
+      } else {
+        item.hidden = true;
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    searchHint.textContent = '共 ' + items.length + ' 条资讯，当前显示 ' + visible + ' 条。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    showToast('已清空搜索条件');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗控制 */
+  var lastFocus = null;
+  function openModal(id){
+    var modal = document.getElementById(id);
+    if(!modal) return;
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    var focusable = modal.querySelector('input, textarea, button');
+    if(focusable) setTimeout(function(){ focusable.focus(); }, 60);
+  }
+  function closeModal(modal){
+    modal.classList.remove('open');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  Array.prototype.slice.call(document.querySelectorAll('[data-open]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-open'));
+    });
+  });
+  Array.prototype.slice.call(document.querySelectorAll('.modal')).forEach(function(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) closeModal(modal);
+    });
+    var closer = modal.querySelector('[data-close]');
+    if(closer) closer.addEventListener('click', function(){ closeModal(modal); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Array.prototype.slice.call(document.querySelectorAll('.modal.open')).forEach(closeModal);
+    }
+  });
+
+  /* 登录表单 */
+  var loginForm = document.getElementById('loginForm');
+  var sendCode = document.getElementById('sendCode');
+  var loginPhone = document.getElementById('loginPhone');
+  sendCode.addEventListener('click', function(){
+    var v = loginPhone.value.trim();
+    if(!/^1\d{10}$/.test(v)){
+      showToast('请输入正确的 11 位手机号');
+      loginPhone.focus();
+      return;
+    }
+    showToast('验证码已发送（演示环境不发送真实短信）');
+  });
+  loginForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = loginPhone.value.trim();
+    var code = document.getElementById('loginCode').value.trim();
+    if(!/^1\d{10}$/.test(phone)){
+      showToast('手机号格式不正确');
+      return;
+    }
+    if(!/^\d{6}$/.test(code)){
+      showToast('请输入 6 位数字验证码');
+      return;
+    }
+    showToast('登录成功，正在进入会员中心（演示）');
+    closeModal(document.getElementById('loginModal'));
+    loginForm.reset();
+  });
+
+  /* 反馈表单 */
+  var feedbackForm = document.getElementById('feedbackForm');
+  feedbackForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast('反馈已提交，感谢你的建议');
+    closeModal(document.getElementById('feedbackModal'));
+    feedbackForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
